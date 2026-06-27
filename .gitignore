@@ -26,3 +26,6 @@ lib.wasm
 
 # Misc
 .DS_Store
+
+# Agent migration backups (local housekeeping, not source)
+.agents/migration/
